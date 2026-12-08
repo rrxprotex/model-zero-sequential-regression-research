@@ -6,7 +6,7 @@ authors:
   - family-names: "Diler"
     given-names: "Hakan"
     affiliation: "Independent Researcher, Türkiye"
-version: "0.1.1"
+version: "0.1.2"
 date-released: "2026-12-09"
 abstract: >-
   This research note documents a deterministic synthetic regression experiment

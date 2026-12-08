@@ -1,8 +1,8 @@
 {
   "title": "Model Zero — Sequential Regression Research",
   "upload_type": "software",
-  "version": "0.1.1",
-  "description": "Repository release v0.1.1 is the first Model Zero snapshot prepared for Zenodo archival after enabling the GitHub integration. It contains the exploratory research note “A Minimal Demonstration of Warm-Started Polynomial Model Expansion from a Linear Baseline”, its Python experiment, captured console output, bibliography, and reproducibility materials. The experiment uses a deterministic synthetic function y = 3x + 5 + 2x^2. It shows that the expanded quadratic model fits this particular synthetic relationship more closely than a linear baseline. It does not isolate the causal effect of parameter inheritance, because both the model capacity and initialization change. This is an exploratory technical report, not a peer-reviewed publication and not a claim of a new machine-learning algorithm. The included research note itself is version 0.1.0; repository release 0.1.1 updates archival metadata and access configuration.",
+  "version": "0.1.2",
+  "description": "Repository release v0.1.2 is the first Model Zero snapshot prepared for Zenodo archival after enabling the GitHub integration. It contains the exploratory research note “A Minimal Demonstration of Warm-Started Polynomial Model Expansion from a Linear Baseline”, its Python experiment, captured console output, bibliography, and reproducibility materials. The experiment uses a deterministic synthetic function y = 3x + 5 + 2x^2. It shows that the expanded quadratic model fits this particular synthetic relationship more closely than a linear baseline. It does not isolate the causal effect of parameter inheritance, because both the model capacity and initialization change. This is an exploratory technical report, not a peer-reviewed publication and not a claim of a new machine-learning algorithm. The included research note itself is version 0.1.0; repository release 0.1.1 updates archival metadata and access configuration.",
   "creators": [
     {
       "name": "Diler, Hakan",
