@@ -5,7 +5,24 @@ type: software
 authors:
   - family-names: "Diler"
     given-names: "Hakan"
-version: 0.1.0
-date-released: 2026-12-08
+    affiliation: "Independent Researcher, Türkiye"
+version: "0.1.1"
+date-released: "2026-12-09"
+abstract: >-
+  This research note documents a deterministic synthetic regression experiment
+  in which a quadratic regression model is initialized from coefficients learned
+  by a linear baseline. The expanded model fits the known quadratic data-generating
+  function more closely on the reported split. Because model capacity and
+  initialization both change, the experiment does not isolate the causal effect
+  of parameter inheritance and does not claim a new machine-learning algorithm.
+keywords:
+  - machine learning
+  - linear regression
+  - polynomial regression
+  - parameter inheritance
+  - warm-start initialization
+  - model expansion
+  - reproducibility
+  - synthetic data
 url: "https://github.com/rrxprotex/model-zero-sequential-regression-research"
 repository-code: "https://github.com/rrxprotex/model-zero-sequential-regression-research"
