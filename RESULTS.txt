@@ -1,0 +1,44 @@
+======================================================================
+MODEL ZERO — DENEY 01: ÖĞRENİLMİŞ BİLGİYİ DEVRALMA
+======================================================================
+Sentetik veri kuralı: y = 3*x + 5 + 2*x^2
+Eğitim x değerleri: 1..8 | Test x değerleri: 9, 10
+
+--- Öğrenilen parametreler ---
+Model 1: u1=210.000000, b1=-25.000000
+Model 2 başlangıçta Model 1'in u1 ve b1 değerlerini devraldı.
+Model 2 son: u2=31.958686, b2=4.660255, a2=197.874322
+
+Model 2'nin x cinsinden yaklaşık denklemi:
+y_hat = 3.1959*x + 4.6603 + 1.9787*x^2
+
+--- Eğitim verisi ---
+   x     gerçek y      Model 1      Model 2
+   1       10.000       -4.000        9.835
+   2       19.000       17.000       18.967
+   3       32.000       38.000       32.057
+   4       49.000       59.000       49.104
+   5       70.000       80.000       70.108
+   6       95.000      101.000       95.070
+   7      124.000      122.000      123.990
+   8      157.000      143.000      156.867
+
+--- Görülmemiş test verisi ---
+   x     gerçek y      Model 1      Model 2
+   9      194.000      164.000      193.701
+  10      235.000      185.000      234.493
+
+--- Hata karşılaştırması (MSE; düşük daha iyi) ---
+Model 1 eğitim MSE: 84.00000000
+Model 2 eğitim MSE: 0.00959806
+Model 1 test   MSE: 1700.00000000
+Model 2 test   MSE: 0.17301106
+
+--- Ne oldu? ---
+1) Model 1 doğrusal bir ilişki öğrendi.
+2) Model 2, Model 1'in öğrendiği iki parametreyle başlatıldı.
+3) Model 2'ye yeni t^2 özelliği eklendi.
+4) Model 2, devraldığı parametreleri de gerektiğinde güncelleyerek
+   yeni ilişkiyi öğrendi. Bu, yalnızca tahminleri bias yapmak değildir.
+
+Deney sınırı: Bu küçük bir regresyon demosudur; Transformer/LLM değildir.
